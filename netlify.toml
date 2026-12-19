@@ -42,6 +42,6 @@ force = true
 
 [[redirects]]
 from = "/raspi"
-to = "https://discuss.kalk.space/t/raspberry-pi-workshop-8/1743"
+to = "https://discuss.kalk.space/t/raspberry-pi-workshop-9-led-edition/1767"
 status = 301
 force = true
